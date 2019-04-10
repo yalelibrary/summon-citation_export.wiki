@@ -1,4 +1,6 @@
-# Mapping Summon Content Types/Fields to corresponding Reference types/Fields
+This document includes the information that we refer to map Summon Content Types or response fields to the corresponding reference types or fields. 
+The Gem maps summon responded fields to RIS/Endnote/RefWorks tagged formats. 
+# Mapping Summon Content Types/Fields to corresponding Reference types/fields
 
 ## Mapping Summon Content Types to corresponding Reference types
 
@@ -36,3 +38,5 @@ Other references:
 1. [Endnote Direct Import](https://support.clarivate.com/Endnote/s/article/EndNote-Directions-for-implementing-EndNote-Direct-Export?r=12&other.CA_OpenACase_.getCommunityId=1&other.LiveAgentChatButton.getContact=1&ui-comm-runtime-components-aura-components-siteforce-qb.Quarterback.validateRoute=1&ui-communities-components-aura-components-forceCommunity-controller.ForceCommunityFeed.getModel=1&ui-communities-components-aura-components-forceCommunity-controller.Headline.getInitData=1&ui-communities-components-aura-components-forceCommunity-seoAssistant.SeoAssistant.getSeoData=1&ui-force-components-controllers-recordGlobalValueProvider.RecordGvp.getRecord=1&ui-self-service-components-controller.ArticleTopicList.getTopics=1&ui-self-service-components-controller.ArticleView.getArticleHeaderDetail=1&language=en_US)
 
 2. [RIS format](https://www.researcherid.com/resources/html/dsy5752-TRS.html) 
+
+3. RefWorks[RefWorks Direct Export](http://www.refworks.com/DirectExport.htm) Direct Import 
