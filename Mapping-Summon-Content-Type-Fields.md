@@ -10,6 +10,7 @@ Note: If a mapping is not found, will use "Generic" as the reference type.
       e.g. RT Journal Article 
 
 * ### Tagged Endnote  [See Defining Reference Types](http://www.msg.ucsf.edu/agard/Software/EndNote%20X1/EndNote%20X1.app/Contents/Resources/EndNote%20X1%20Help/07Import/Creating_a_TaggedENImprtFl.htm)
+
 Note: If a mapping is not found, will use "Generic" as the reference type.   
       %0 in the Endnote tagged field specifies the content type
 
