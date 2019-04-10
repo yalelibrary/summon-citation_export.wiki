@@ -17,6 +17,7 @@ Note: If a mapping is not found, will use "Generic" as the reference type.
 * ### [RIS see Reference Type ](https://www.researcherid.com/resources/html/dsy5752-TRS.html) or [Supported Reference Types](https://www.researcherid.com/resources/html/dsy5752-TRS.html)
     (RIS can be used to export Endnote, RefWorks or other citations) 
      RIS can be implemented to direct export Endnote 
+
 Note: If a mapping is not found, will use "GEN" (The name of Generic in RIS tag) as the reference type.
      TY in the RIS mapping fields specifies the reference type
 
