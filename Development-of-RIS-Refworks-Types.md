@@ -12,7 +12,7 @@ Ultimately, this meant making the following changes:
   * `lib/summon/ris_mappings.rb`
   * `lib/summon/endnote_mappings.rb`
   * `lib/summon/refworks_mappings.rb` (duplicate of original)
-4. Duplicate `lib/summon/RT.yaml' to match other content-maps:
+4. Duplicate `lib/summon/RT.yaml` to match other content-maps:
   * `lib/summon/ris_content_types.yaml`
   * `lib/summon/endnote_content_types.yaml`
   * `lib/summon/refworks_content_types.yaml` (duplicate of original)
