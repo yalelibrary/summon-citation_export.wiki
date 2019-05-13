@@ -6,7 +6,7 @@ The original thought was to factor out any Refworks-specific formats and languag
 
 Ultimately, this meant making the following changes:
 
-1. Duplicating lib/summon/refworks.rb into lib/summon/ris.rb and lib/summon/endnote.rb
+1. Duplicating `lib/summon/refworks.rb` into `lib/summon/ris.rb` and `lib/summon/endnote.rb`
 2. Change all references in file from refworks to associated export type
 3. Duplicating `lib/summon/mappings.rb` to be content-type specific:
   * `lib/summon/ris_mappings.rb`
