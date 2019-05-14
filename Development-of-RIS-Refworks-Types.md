@@ -25,3 +25,7 @@ Now all of these functions are available for use. However, you still need to cal
 4. Create method in SpectrumController which allows controller to respond to those format types, such as `ris` or `refworks`. Collect the ID's of documents using `params` and then exporting to format type of `ris` or `refworks` for instance, will allow the controller to respond to the proper type.
 
 Changes can be found here: https://github.com/yalelibrary/search-frontend/pull/699/files
+
+## TODO:
+
+Tests have not been changed since features were added, so tests either need to be added or modified. Certainly before this gem would be released to the public, but also probably best to do this anyway.
