@@ -16,6 +16,7 @@ Note: If a mapping is not found, will use "Generic" as the reference type.
       %0 in the Endnote tagged field specifies the content type
 
 * [RIS see Reference Type ](https://www.researcherid.com/resources/html/dsy5752-TRS.html) or [Supported Reference Types](https://www.researcherid.com/resources/html/dsy5752-TRS.html)
+     https://github.com/aurimasv/translators/wiki/RIS-Tag-Map-(narrow)
     (RIS can be used to export Endnote, RefWorks or other citations) 
      RIS can be implemented to direct export Endnote 
 
