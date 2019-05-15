@@ -40,4 +40,4 @@ Other references:
 
 2. [RIS format](https://www.researcherid.com/resources/html/dsy5752-TRS.html) 
 
-3. **RefWorks**<br /> [RefWorks Direct Export](http://www.refworks.com/DirectExport.htm)<br />  Direct Import 
+3. **RefWorks**<br /> [RefWorks Direct Export](http://www.refworks.com/DirectExport.htm)<br />  
