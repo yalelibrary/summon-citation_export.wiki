@@ -37,7 +37,7 @@ Once you're done debugging/testing, push up to the repository, you'll want to di
 
 Finally, point your Gemfile to the branch to verify that it works as expected:
 
-* `gem 'blacklight-marc', github: 'yalelibrary/summon-citation_export', branch: 'your-feature-branch'
+* `gem 'summon-citation_export', github: 'yalelibrary/summon-citation_export', branch: 'your-feature-branch'
 
 Once you've tested it, you should be okay to do a pull request back to the test branch for code review.
 
