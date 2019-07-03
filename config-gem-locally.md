@@ -33,7 +33,7 @@ You need to point your Gemfile to the remote repo and then whatever git branch y
 
 Once you're done debugging/testing, push up to the repository, you'll want to disable the bundle config so it points to the proper location:
 
-* bundle config --delete local.summon-citaton_export
+* bundle config --delete local.summon-citation_export
 
 Finally, point your Gemfile to the branch to verify that it works as expected:
 
